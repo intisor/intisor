@@ -1,84 +1,57 @@
 ### Abdulawwal Intisor
 
-**I build systems that keep working when the network, the budget, or the grid doesn't.**
-.NET and TypeScript, shipped to real users in Nigeria — classrooms, plant rooms, storefronts,
-and phone-only businesses. Most of it is private; the parts worth sharing are below.
+**.NET developer in Akure, Nigeria. I build offline-first systems that keep working when the network, the power, or the budget doesn't.**
 
-<sub>[intitech.dev](https://intitech.dev) · [zikfash.com](https://zikfash.com) · [viidii.app](https://viidii.app)</sub>
+I am looking for a **remote junior or entry-level .NET role**, full-time or internship. I work in WAT (UTC+1) and overlap with Europe and US mornings.
 
----
-
-## Flagship systems
-
-**VIIDII / CIIVA** — live classroom infrastructure
-Blazor Web App on .NET 10 with SignalR room hubs, EF Core persistence split into transient
-presence versus durable attendance segments, and an audio path built for sub-50 kbps so
-captions survive a bad connection. Ships as a PWA plus Google Meet and Microsoft Teams
-add-ins that inject a roster drawer into an active call.
-
-**SitePulse MEP** — offline-first MEP field operations
-.NET 10 minimal APIs over SQLite WAL (or Postgres + TimescaleDB), idempotent UUIDv7 telemetry
-sync, and a SignalR-fed Three.js plant-room twin. The field probe is an ESP32-S3 Modbus RTU
-master emitting an exact 48-byte CRC16 BLE frame into a 10k-slot ring buffer; SLA reports are
-signed on-device with ECDSA P-256 so a field engineer can produce a verifiable PDF with no
-connectivity.
-
-**KILANJE** — autonomous food and metabolic OS
-Flutter client over a .NET 10 FastEndpoints API. A "culinary compiler" turns pantry state
-into a cookable plan, backed by vector RAG over ingredient data, Open Food Facts hydration,
-and an OSM radius search for rescuing stock that is about to expire.
-
-**Zikfash** — bespoke fashion commerce with a WhatsApp operations agent
-Supabase-backed PWA plus a Baileys agent that talks to tailors in human-paced bursts, reads
-handwritten measurement cards with OCR, and runs scheduled briefings with exactly-once state
-so a shop never gets the same message twice.
-
-**Also shipped:** StreakKit (deterministic streak engine: IANA logical days, SHA-256 hash-chained
-event verification, offline outbox, SDKs in TS/Kotlin/Flutter/RN) · Alify
-([`ujify`](https://github.com/intisor/ujify), Spotify PKCE observer over an immutable SQLite
-lyric ledger) · Digitance (WebAuthn passkeys, geofenced selfie attendance) · AMSA Nigeria
-(.NET API for a national org hierarchy, plus a Blazor reporting system).
+[Portfolio](https://intitech.dev/work/) · [CV](https://intitech.dev/cv/) · [LinkedIn](https://linkedin.com/in/intitechdev) · [Email](mailto:abdulawwalintisor777@gmail.com)
 
 ---
+
+## Live products
+
+**[ZikFash](https://zikfash.com)** · measurement book for bespoke tailors
+Blazor WebAssembly on ASP.NET Core, SQLite in WAL mode, a queued sync path, and printable cut sheets. Built for a shop where the connection drops mid-measurement. My mother's tailoring business was the first user.
+
+**[VIIDII](https://viidii.app)** · attendance for a 400-student lecture hall
+.NET 10 with SignalR presence, rotating session tokens and an append-only check-in log. The token rotation is what stops one student signing for five.
+
+**AMSA Reporting** · internal
+Blazor Server reporting with JWT role scoping and an explicit draft-to-approved state machine across four approval tiers.
 
 ## Open source
 
-Eight small tools, extracted from the work above, each with tests, CI and an `llms.txt` for
-coding agents.
+Small tools extracted from the work above. Each has tests and a README that runs in a few minutes.
 
-| Repo | What it solves | Get it |
-| :--- | :--- | :--- |
-| [`wireframe`](https://github.com/intisor/wireframe) | 48-byte telemetry frames, CRC16, ring buffer, Modbus decoders, device simulator | `pip install git+https://github.com/intisor/wireframe` |
-| [`clip-to-file`](https://github.com/intisor/clip-to-file) | Large clipboard copies become a real file, so AI chats attach them instead of pasting them | `dotnet publish src` |
-| [`wa-format`](https://github.com/intisor/wa-format) | Markdown → WhatsApp dialect. Fixes the `**bold**` and `# heading` that render literally | `npm i github:intisor/wa-format` |
-| [`logical-day`](https://github.com/intisor/logical-day) | "Which day is it for this user?" — grace windows, DST, exempt weekdays | `npm i github:intisor/logical-day` |
-| [`politeness`](https://github.com/intisor/politeness) | Pacing policy for scripted actions: caps, working hours, rest windows, dedupe | `npm i github:intisor/politeness` |
-| [`qr-label-sheet`](https://github.com/intisor/qr-label-sheet) | Print-exact QR labels: mm-true SVG and A4 PDF written byte by byte | `npm i github:intisor/qr-label-sheet` |
-| [`polyhaven-fetch`](https://github.com/intisor/polyhaven-fetch) | CC0 glTF and PBR textures into `public/assets` in one command | `npx github:intisor/polyhaven-fetch` |
-| [`woo-price-index`](https://github.com/intisor/woo-price-index) | Price benchmarks from public WooCommerce stores, with FX fallback | `npx github:intisor/woo-price-index` |
-
-<sub>Also public: [`MustaCreates`](https://github.com/intisor/MustaCreates) — an offline-first
-story and animation studio that runs entirely in the browser, for one user's Android phone.</sub>
-
----
+| Repo | What it does |
+| :--- | :--- |
+| [`clip-to-file`](https://github.com/intisor/clip-to-file) | Turns a large clipboard copy into a real file, so AI chats attach it instead of truncating it |
+| [`wireframe`](https://github.com/intisor/wireframe) | 48-byte telemetry frames, CRC16, ring buffer, Modbus decoders, device simulator |
+| [`qr-label-sheet`](https://github.com/intisor/qr-label-sheet) | Print-exact QR labels as millimetre-true SVG and A4 PDF |
+| [`politeness`](https://github.com/intisor/politeness) | Pacing policy for scripted actions: daily caps, working hours, rest windows |
+| [`logical-day`](https://github.com/intisor/logical-day) | Which day it is for a user, with grace windows and DST handled |
+| [`wa-format`](https://github.com/intisor/wa-format) | Markdown to WhatsApp dialect, because `**bold**` renders literally there |
 
 ## Stack
 
-**Backend** — C# / .NET 9–10 · ASP.NET Core · FastEndpoints · SignalR · EF Core · Dapper · NestJS · Express 5 · FastAPI
+**Backend** C# · .NET 10 · ASP.NET Core · Minimal APIs · Blazor WASM / Server · EF Core · SignalR
 
-**Frontend** — TypeScript · React 19 · Vite · Tailwind v4 · Blazor · React Native
+**Data** SQLite (WAL) · SQL Server · PostgreSQL · IndexedDB
 
-**Mobile & desktop** — Flutter / Dart · Kotlin + Compose · Windows C#
+**Frontend** TypeScript · React · Tailwind · HTML / CSS
 
-**Data** — SQL Server · PostgreSQL (Neon, TimescaleDB) · Supabase · SQLite WAL · MongoDB · Redis
+**Security** JWT · role-based access · append-only audit logs · hashing
 
-**Embedded** — ESP32-S3 · FreeRTOS · Modbus RTU / RS485 · BLE 5.0 · ESP-IDF / PlatformIO
+**Tooling** Git · GitHub Actions · Docker · Postman · Linux
 
-**AI** — Gemini · OpenRouter · Groq · Ollama (BYOK) · embeddings and RAG · on-device vision
+## How I work
 
-**Infra** — Azure · Docker Compose · GitHub Actions · Fly.io
+- I write the trade-off down before I write the code.
+- I test the edge case that breaks in the field, not the happy path.
+- I ship with handover notes, because someone else has to run it.
 
----
+## Availability
 
-<sub>**[intitech.dev](https://intitech.dev)** — built in Nigeria. Every repository carries the
-same credit in its README, package metadata and `llms.txt`.</sub>
+Remote worldwide. WAT (UTC+1), with overlap across Europe and US mornings. Open to full-time junior roles, internships and contract work. Ask me about start dates.
+
+<sub>[intitech.dev](https://intitech.dev) · [zikfash.com](https://zikfash.com) · [viidii.app](https://viidii.app)</sub>
