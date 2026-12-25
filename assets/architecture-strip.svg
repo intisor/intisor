@@ -1,58 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 146" width="880" height="146" role="img" aria-label="INTITECH Offline-First Write Path Architecture">
-  <defs>
-    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 124" width="880" height="124" role="img" aria-label="INTITECH Write Path: Capture, Protect, Reconcile, Prove">
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    .packet { stroke-dasharray: 6 8; animation: move 1.5s linear infinite; }
-    .glowPulse { animation: gp 2.4s ease-in-out infinite; }
-    @keyframes move { to { stroke-dashoffset: -28; } }
-    @keyframes gp { 0%, 100% { stroke-opacity: 0.9; } 50% { stroke-opacity: 0.35; } }
+    .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .wire { stroke-dasharray: 4 6; animation: w 1.4s linear infinite; }
+    @keyframes w { to { stroke-dashoffset: -20; } }
   </style>
 
-  <rect x="1" y="1" width="878" height="144" rx="14" fill="url(#stripBg)" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="28" y="28" class="mono" font-size="9.5" font-weight="700" fill="#64748b" letter-spacing="1.2">THE INTITECH PATTERN · EVERY SYSTEM STARTS WITH A REAL-WORLD FAILURE</text>
+  <!-- Sharp outer frame, 0px radius -->
+  <rect x="0.5" y="0.5" width="879" height="123" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+  <line x1="0" y1="28" x2="880" y2="28" stroke="#27272a" stroke-width="1"/>
+  <text x="20" y="18" class="mono" font-size="9.5" fill="#71717a" letter-spacing="1.4">EXECUTION MODEL // OFFLINE-FIRST WRITE PATH</text>
+  <text x="860" y="18" text-anchor="end" class="mono" font-size="9.5" fill="#52525b">LOCAL TRUTH → CLOUD SYNC</text>
 
-  <!-- Node 1 -->
-  <rect x="28" y="44" width="176" height="78" rx="10" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.4" class="glowPulse"/>
-  <text x="44" y="66" class="mono" font-size="9" fill="#2dd4bf" font-weight="700">01 / CAPTURE</text>
-  <text x="44" y="86" class="sans" font-size="13" fill="#f8fafc" font-weight="700">Device-First Draft</text>
-  <text x="44" y="105" class="mono" font-size="9.5" fill="#94a3b8">SQLite WAL · IndexedDB</text>
+  <!-- 4 Equal Sharp Cells with vertical dividers -->
+  <line x1="220" y1="28" x2="220" y2="124" stroke="#27272a" stroke-width="1"/>
+  <line x1="440" y1="28" x2="440" y2="124" stroke="#27272a" stroke-width="1"/>
+  <line x1="660" y1="28" x2="660" y2="124" stroke="#27272a" stroke-width="1"/>
 
-  <!-- Arrow 1 -->
-  <line x1="204" y1="83" x2="244" y2="83" stroke="#1e3a4c" stroke-width="2"/>
-  <line x1="204" y1="83" x2="244" y2="83" stroke="#2dd4bf" stroke-width="2" class="packet"/>
-  <polygon points="244,78 254,83 244,88" fill="#2dd4bf"/>
+  <!-- Cell 1 -->
+  <text x="20" y="52" class="mono" font-size="9.5" fill="#71717a">01 // CAPTURE</text>
+  <text x="20" y="76" class="sans" font-size="14" font-weight="600" fill="#fafafa">Device-First Commit</text>
+  <text x="20" y="98" class="mono" font-size="10" fill="#a1a1aa">SQLite WAL · IndexedDB</text>
+  <line x1="186" y1="71" x2="216" y2="71" stroke="#52525b" stroke-width="1"/>
+  <line x1="186" y1="71" x2="216" y2="71" stroke="#fafafa" stroke-width="1" class="wire"/>
 
-  <!-- Node 2 -->
-  <rect x="256" y="44" width="176" height="78" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.3"/>
-  <text x="272" y="66" class="mono" font-size="9" fill="#fbbf24" font-weight="700">02 / PROTECT</text>
-  <text x="272" y="86" class="sans" font-size="13" fill="#f8fafc" font-weight="700">Idempotent Queue</text>
-  <text x="272" y="105" class="mono" font-size="9.5" fill="#94a3b8">UUIDv7 · HMAC-SHA256</text>
+  <!-- Cell 2 -->
+  <text x="240" y="52" class="mono" font-size="9.5" fill="#71717a">02 // PROTECT</text>
+  <text x="240" y="76" class="sans" font-size="14" font-weight="600" fill="#fafafa">Idempotent Outbox</text>
+  <text x="240" y="98" class="mono" font-size="10" fill="#a1a1aa">UUIDv7 · HMAC-SHA256</text>
+  <line x1="406" y1="71" x2="436" y2="71" stroke="#52525b" stroke-width="1"/>
+  <line x1="406" y1="71" x2="436" y2="71" stroke="#fafafa" stroke-width="1" class="wire"/>
 
-  <!-- Arrow 2 -->
-  <line x1="432" y1="83" x2="472" y2="83" stroke="#1e3a4c" stroke-width="2"/>
-  <line x1="432" y1="83" x2="472" y2="83" stroke="#fbbf24" stroke-width="2" class="packet"/>
-  <polygon points="472,78 482,83 472,88" fill="#fbbf24"/>
+  <!-- Cell 3 -->
+  <text x="460" y="52" class="mono" font-size="9.5" fill="#71717a">03 // RECONCILE</text>
+  <text x="460" y="76" class="sans" font-size="14" font-weight="600" fill="#fafafa">Server State &amp; RBAC</text>
+  <text x="460" y="98" class="mono" font-size="10" fill="#a1a1aa">.NET 10 · Postgres · Convex</text>
+  <line x1="626" y1="71" x2="656" y2="71" stroke="#52525b" stroke-width="1"/>
+  <line x1="626" y1="71" x2="656" y2="71" stroke="#22c55e" stroke-width="1" class="wire"/>
 
-  <!-- Node 3 -->
-  <rect x="484" y="44" width="176" height="78" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.3"/>
-  <text x="500" y="66" class="mono" font-size="9" fill="#38bdf8" font-weight="700">03 / RECONCILE</text>
-  <text x="500" y="86" class="sans" font-size="13" fill="#f8fafc" font-weight="700">Server Truth &amp; RBAC</text>
-  <text x="500" y="105" class="mono" font-size="9.5" fill="#94a3b8">.NET 10 · Postgres · Audit</text>
-
-  <!-- Arrow 3 -->
-  <line x1="660" y1="83" x2="692" y2="83" stroke="#1e3a4c" stroke-width="2"/>
-  <line x1="660" y1="83" x2="692" y2="83" stroke="#34d399" stroke-width="2" class="packet"/>
-  <polygon points="692,78 702,83 692,88" fill="#34d399"/>
-
-  <!-- Node 4 -->
-  <rect x="704" y="44" width="148" height="78" rx="10" fill="#0c2627" stroke="#10b981" stroke-width="1.3"/>
-  <text x="720" y="66" class="mono" font-size="9" fill="#34d399" font-weight="700">04 / PROVE</text>
-  <text x="720" y="86" class="sans" font-size="13" fill="#f8fafc" font-weight="700">Signed Receipt</text>
-  <text x="720" y="105" class="mono" font-size="9.5" fill="#99f6e4">ECDSA P-256 · PDF</text>
+  <!-- Cell 4 -->
+  <text x="680" y="52" class="mono" font-size="9.5" fill="#22c55e">04 // PROVE</text>
+  <text x="680" y="76" class="sans" font-size="14" font-weight="600" fill="#fafafa">Auditable Receipt</text>
+  <text x="680" y="98" class="mono" font-size="10" fill="#a1a1aa">ECDSA P-256 · Immutable Log</text>
 </svg>

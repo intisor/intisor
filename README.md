@@ -5,13 +5,13 @@
 </a>
 
 <p>
-  <a href="https://intitech.dev"><img src="https://img.shields.io/badge/Portfolio-intitech.dev-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://zikfash.com"><img src="https://img.shields.io/badge/ZikFash-Live-10b981?style=for-the-badge" alt="ZikFash" /></a>
-  <a href="https://viidii.app"><img src="https://img.shields.io/badge/VIIDII-Live-10b981?style=for-the-badge" alt="VIIDII" /></a>
-  <a href="https://iweoja.intitech.dev"><img src="https://img.shields.io/badge/Iwe_Oja-Live-0284c7?style=for-the-badge" alt="Iwe Oja" /></a>
-  <a href="https://ojaprices.intitech.dev"><img src="https://img.shields.io/badge/Eloni-Live-0284c7?style=for-the-badge" alt="Eloni" /></a>
-  <a href="https://www.linkedin.com/in/intitechdev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/intitechdev"><img src="https://img.shields.io/badge/X-@intitechdev-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://intitech.dev"><img src="https://img.shields.io/badge/PORTFOLIO-intitech.dev-09090b?style=flat-square&labelColor=18181b" alt="Portfolio" /></a>
+  <a href="https://zikfash.com"><img src="https://img.shields.io/badge/ZIKFASH-zikfash.com-09090b?style=flat-square&labelColor=18181b" alt="ZikFash" /></a>
+  <a href="https://viidii.app"><img src="https://img.shields.io/badge/VIIDII-viidii.app-09090b?style=flat-square&labelColor=18181b" alt="VIIDII" /></a>
+  <a href="https://iweoja.intitech.dev"><img src="https://img.shields.io/badge/IWE_OJA-live-09090b?style=flat-square&labelColor=18181b" alt="Iwe Oja" /></a>
+  <a href="https://ojaprices.intitech.dev"><img src="https://img.shields.io/badge/ELONI-live-09090b?style=flat-square&labelColor=18181b" alt="Eloni" /></a>
+  <a href="https://www.linkedin.com/in/intitechdev/"><img src="https://img.shields.io/badge/LINKEDIN-intitechdev-09090b?style=flat-square&labelColor=18181b" alt="LinkedIn" /></a>
+  <a href="https://x.com/intitechdev"><img src="https://img.shields.io/badge/X-@intitechdev-09090b?style=flat-square&labelColor=18181b" alt="X" /></a>
 </p>
 
 </div>
@@ -92,23 +92,23 @@ Instead of forcing traders into rigid SKU forms, **Eloni** tracks channel-separa
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-S3" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white" alt="Fly.io" />
+  <img src="https://img.shields.io/badge/C%23-18181b?style=flat-square" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET_10-18181b?style=flat-square" alt=".NET 10" />
+  <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React_19-18181b?style=flat-square" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-18181b?style=flat-square" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SQLite_WAL-18181b?style=flat-square" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Kotlin-18181b?style=flat-square" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/ESP32--S3-18181b?style=flat-square" alt="ESP32-S3" />
+  <img src="https://img.shields.io/badge/Cloudflare-18181b?style=flat-square" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square" alt="Docker" />
+  <img src="https://img.shields.io/badge/Azure-18181b?style=flat-square" alt="Azure" />
+  <img src="https://img.shields.io/badge/Fly.io-18181b?style=flat-square" alt="Fly.io" />
 </p>
 
 ## Availability

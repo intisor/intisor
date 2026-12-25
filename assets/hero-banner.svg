@@ -1,134 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 245" width="880" height="245" role="img" aria-label="Abdulawwal Intisor — INTITECH Systems Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="Abdulawwal Intisor — INTITECH Systems Engineering">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090f1d"/>
-      <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0c2627"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2dd4bf"/>
-      <stop offset="50%" stop-color="#5eead4"/>
-      <stop offset="100%" stop-color="#fbbf24"/>
-    </linearGradient>
-    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#0f766e" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.6"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.65"/>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#27272a"/>
     </pattern>
-    <radialGradient id="glow1" cx="82%" cy="28%" r="42%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="15%" cy="85%" r="38%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; }
-    .flow { stroke-dasharray: 7 7; animation: flow 1.8s linear infinite; }
-    .flowSlow { stroke-dasharray: 5 9; animation: flow 3.1s linear infinite; }
-    .floatDot { animation: floatDot 4s ease-in-out infinite; }
-    .scan { animation: scan 6s ease-in-out infinite; }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
-    }
-    @keyframes flow {
-      to { stroke-dashoffset: -28; }
-    }
-    @keyframes floatDot {
-      0%, 100% { transform: translateY(0px); opacity: 0.7; }
-      50% { transform: translateY(-4px); opacity: 1; }
-    }
-    @keyframes scan {
-      0% { transform: translateX(0); opacity: 0; }
-      15% { opacity: 0.35; }
-      85% { opacity: 0.35; }
-      100% { transform: translateX(880px); opacity: 0; }
-    }
+    .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .blink { animation: blink 1.1s steps(1, end) infinite; }
+    .led { animation: led 2.4s ease-in-out infinite; }
+    .trace { stroke-dasharray: 4 10; animation: trace 2.2s linear infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+    @keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes trace { to { stroke-dashoffset: -28; } }
   </style>
 
-  <!-- Base Frame -->
-  <rect x="1" y="1" width="878" height="243" rx="16" fill="url(#bg)" stroke="url(#borderGlow)" stroke-width="1.5"/>
-  <rect x="1" y="1" width="878" height="243" rx="16" fill="url(#grid)"/>
-  <rect x="1" y="1" width="878" height="243" rx="16" fill="url(#glow1)"/>
-  <rect x="1" y="1" width="878" height="243" rx="16" fill="url(#glow2)"/>
+  <!-- Pure obsidian ground + razor 1px frame -->
+  <rect x="0.5" y="0.5" width="879" height="235" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="234" fill="url(#dotgrid)"/>
 
-  <!-- Subtle animated scan highlight -->
-  <rect class="scan" x="-60" y="2" width="60" height="241" fill="#2dd4bf" opacity="0.06"/>
+  <!-- Top structural rule + Swiss metadata bar -->
+  <line x1="0" y1="36" x2="880" y2="36" stroke="#27272a" stroke-width="1"/>
+  <rect x="24" y="13" width="6" height="6" fill="#22c55e" class="led"/>
+  <text x="38" y="21" class="mono" font-size="10" fill="#a1a1aa" letter-spacing="1.4">INTITECH // SYSTEMS ENGINEERING</text>
+  <text x="856" y="21" text-anchor="end" class="mono" font-size="10" fill="#71717a" letter-spacing="0.8">AKURE, NG · WAT (UTC+1) · OPEN TO REMOTE</text>
 
-  <!-- Decorative live circuit lines on right -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M 590 78 L 650 78 L 675 56 L 835 56" stroke="#1e3a4c" stroke-width="1.5"/>
-    <path class="flow" d="M 590 78 L 650 78 L 675 56 L 835 56" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.75"/>
-    <path d="M 615 128 L 705 128 L 730 152 L 840 152" stroke="#1e3a4c" stroke-width="1.5"/>
-    <path class="flowSlow" d="M 615 128 L 705 128 L 730 152 L 840 152" stroke="#fbbf24" stroke-width="1.4" stroke-opacity="0.7"/>
-    <path d="M 640 185 L 760 185 L 785 204 L 848 204" stroke="#1e3a4c" stroke-width="1.2"/>
-    <path class="flow" d="M 640 185 L 760 185 L 785 204 L 848 204" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.6"/>
+  <!-- Corner registration crosshairs -->
+  <g stroke="#52525b" stroke-width="1">
+    <line x1="12" y1="48" x2="20" y2="48"/><line x1="16" y1="44" x2="16" y2="52"/>
+    <line x1="860" y1="48" x2="868" y2="48"/><line x1="864" y1="44" x2="864" y2="52"/>
+    <line x1="12" y1="220" x2="20" y2="220"/><line x1="16" y1="216" x2="16" y2="224"/>
+    <line x1="860" y1="220" x2="868" y2="220"/><line x1="864" y1="216" x2="864" y2="224"/>
   </g>
 
-  <!-- Right-side Telemetry Status Mini-Card -->
-  <rect x="646" y="72" width="198" height="118" rx="10" fill="#0b1324" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
-  <circle class="pulse" cx="664" cy="92" r="4" fill="#10b981"/>
-  <text x="676" y="96" class="mono" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="0.8">SYSTEM STATUS</text>
+  <!-- Left column: Name & crisp thesis -->
+  <text x="36" y="96" class="sans" font-size="38" font-weight="700" fill="#fafafa" letter-spacing="-1.2">Abdulawwal Intisor</text>
+  <rect x="374" y="70" width="2.5" height="28" fill="#fafafa" class="blink"/>
 
-  <text x="662" y="120" class="mono" font-size="10" fill="#64748b">location</text>
-  <text x="828" y="120" text-anchor="end" class="mono" font-size="10" fill="#e2e8f0">Akure, NG (WAT)</text>
-
-  <text x="662" y="140" class="mono" font-size="10" fill="#64748b">core stack</text>
-  <text x="828" y="140" text-anchor="end" class="mono" font-size="10" fill="#2dd4bf">.NET 10 · TS · Py</text>
-
-  <text x="662" y="160" class="mono" font-size="10" fill="#64748b">live apps</text>
-  <text x="828" y="160" text-anchor="end" class="mono" font-size="10" fill="#fbbf24">8+ deployed</text>
-
-  <text x="662" y="179" class="mono" font-size="10" fill="#64748b">availability</text>
-  <text x="828" y="179" text-anchor="end" class="mono" font-size="10" fill="#34d399">Open · Remote</text>
-
-  <!-- Floating accent dots -->
-  <circle class="floatDot" cx="835" cy="56" r="3.5" fill="#2dd4bf"/>
-  <circle class="floatDot" cx="615" cy="128" r="3" fill="#fbbf24"/>
-  <circle class="floatDot" cx="840" cy="152" r="2.8" fill="#fbbf24"/>
-
-  <!-- Top Brand Pill -->
-  <rect x="40" y="34" width="186" height="26" rx="13" fill="#134e4a" fill-opacity="0.45" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1"/>
-  <circle class="pulse" cx="55" cy="47" r="3.5" fill="#2dd4bf"/>
-  <text x="66" y="51" class="mono" font-size="10" font-weight="700" fill="#99f6e4" letter-spacing="1">INTITECH · SYSTEMS</text>
-
-  <!-- Hero Title -->
-  <text x="40" y="106" class="sans" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">Abdulawwal Intisor</text>
-
-  <!-- Tagline -->
-  <text x="40" y="138" class="sans" font-size="16" font-weight="500" fill="url(#accentGrad)">
-    Software that survives the real world — offline-first, fault-tolerant, human-aware.
+  <text x="36" y="128" class="sans" font-size="15.5" font-weight="400" fill="#d4d4d8" letter-spacing="-0.2">
+    I build offline-first software that keeps running when the network, power, or budget doesn't.
   </text>
 
-  <!-- Subtitle -->
-  <text x="40" y="164" class="mono" font-size="11.5" fill="#94a3b8">
-    Building resilient backends, edge telemetry, and voice-first tools across Nigeria.
+  <text x="36" y="154" class="mono" font-size="11" fill="#71717a">
+    .NET 10  /  TypeScript  /  Python  /  PostgreSQL  /  SQLite WAL  /  ESP32-S3 BLE
   </text>
 
-  <!-- Bottom Pillar Pills -->
-  <g transform="translate(40, 186)">
-    <rect x="0" y="0" width="108" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="54" y="18" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">C# / .NET 10</text>
+  <!-- Bottom hairline telemetry bar -->
+  <line x1="36" y1="178" x2="594" y2="178" stroke="#27272a" stroke-width="1"/>
+  <line x1="36" y1="178" x2="594" y2="178" stroke="#fafafa" stroke-width="1" stroke-opacity="0.55" class="trace"/>
 
-    <rect x="118" y="0" width="110" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="173" y="18" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">TS · Next · React</text>
+  <text x="36" y="202" class="mono" font-size="10" fill="#a1a1aa">WEB</text>
+  <text x="68" y="202" class="mono" font-size="10" fill="#fafafa">intitech.dev</text>
 
-    <rect x="238" y="0" width="106" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="291" y="18" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">Python · AI</text>
+  <text x="172" y="202" class="mono" font-size="10" fill="#a1a1aa">LIVE</text>
+  <text x="206" y="202" class="mono" font-size="10" fill="#d4d4d8">zikfash.com · viidii.app · iweoja · eloni · tazun</text>
 
-    <rect x="354" y="0" width="118" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="413" y="18" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">SQL · Postgres</text>
+  <!-- Right column: Sharp specification table -->
+  <line x1="622" y1="36" x2="622" y2="236" stroke="#27272a" stroke-width="1"/>
 
-    <rect x="482" y="0" width="114" height="28" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="539" y="18" text-anchor="middle" class="mono" font-size="10" fill="#99f6e4">Offline-First</text>
-  </g>
+  <rect x="640" y="54" width="216" height="158" fill="#0c0c0e" stroke="#27272a" stroke-width="1"/>
+  <line x1="640" y1="80" x2="856" y2="80" stroke="#27272a" stroke-width="1"/>
+  <text x="652" y="71" class="mono" font-size="9.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.2">SPEC // RUNTIME</text>
+  <text x="844" y="71" text-anchor="end" class="mono" font-size="9.5" fill="#22c55e">ONLINE</text>
+
+  <text x="652" y="102" class="mono" font-size="10" fill="#71717a">FLOOR</text>
+  <text x="844" y="102" text-anchor="end" class="mono" font-size="10" fill="#fafafa">2G / Offline</text>
+  <line x1="652" y1="112" x2="844" y2="112" stroke="#18181b" stroke-width="1"/>
+
+  <text x="652" y="129" class="mono" font-size="10" fill="#71717a">CORE</text>
+  <text x="844" y="129" text-anchor="end" class="mono" font-size="10" fill="#fafafa">C# · TS · Py</text>
+  <line x1="652" y1="139" x2="844" y2="139" stroke="#18181b" stroke-width="1"/>
+
+  <text x="652" y="156" class="mono" font-size="10" fill="#71717a">SHIPPED</text>
+  <text x="844" y="156" text-anchor="end" class="mono" font-size="10" fill="#fafafa">11 Systems</text>
+  <line x1="652" y1="166" x2="844" y2="166" stroke="#18181b" stroke-width="1"/>
+
+  <text x="652" y="183" class="mono" font-size="10" fill="#71717a">OSS</text>
+  <text x="844" y="183" text-anchor="end" class="mono" font-size="10" fill="#fafafa">8 Micro-tools</text>
+  <line x1="652" y1="193" x2="844" y2="193" stroke="#18181b" stroke-width="1"/>
+
+  <text x="652" y="206" class="mono" font-size="9" fill="#52525b">0 TRACKERS · 100% OWNED</text>
 </svg>
