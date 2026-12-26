@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="INTITECH Verified Output and Recognition">
+  <style>
+    .bg { fill: #09090b; }
+    .border { fill: none; stroke: #27272a; stroke-width: 1; }
+    .div { stroke: #27272a; stroke-width: 1; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 24px; font-weight: 700; fill: #f4f4f5; letter-spacing: -0.02em; }
+    .val-accent { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 24px; font-weight: 700; fill: #22c55e; letter-spacing: -0.02em; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 500; fill: #71717a; letter-spacing: 0.14em; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; fill: #52525b; letter-spacing: 0.08em; }
+    .pulse { animation: blink 2.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="100" />
+  <rect class="border" x="0.5" y="0.5" width="1199" height="99" />
+
+  <!-- Top accent line -->
+  <line x1="0" y1="1.5" x2="1200" y2="1.5" stroke="#27272a" stroke-width="1" />
+  <line x1="0" y1="1.5" x2="200" y2="1.5" stroke="#22c55e" stroke-width="2" />
+
+  <!-- Vertical dividers (6 equal columns of 200px) -->
+  <line class="div" x1="200" y1="18" x2="200" y2="82" />
+  <line class="div" x1="400" y1="18" x2="400" y2="82" />
+  <line class="div" x1="600" y1="18" x2="600" y2="82" />
+  <line class="div" x1="800" y1="18" x2="800" y2="82" />
+  <line class="div" x1="1000" y1="18" x2="1000" y2="82" />
+
+  <!-- Col 1: Contributions -->
+  <circle class="pulse" cx="26" cy="25" r="3" fill="#22c55e" />
+  <text class="lbl" x="36" y="29">CONTRIBS / 12 MO</text>
+  <text class="val-accent" x="24" y="61">2,698</text>
+  <text class="sub" x="24" y="80">814 PUBLIC · 1,781 PRIVATE</text>
+
+  <!-- Col 2: Public Repos -->
+  <text class="lbl" x="224" y="29">PUBLIC REPOS</text>
+  <text class="val" x="224" y="61">60</text>
+  <text class="sub" x="224" y="80">.NET 10 · TS · PYTHON</text>
+
+  <!-- Col 3: FUTA MTC 6.0 -->
+  <text class="lbl" x="424" y="29">FUTA MTC 6.0</text>
+  <text class="val-accent" x="424" y="61">1ST</text>
+  <text class="sub" x="424" y="80">MEET THE CEOS · ZIKFASH</text>
+
+  <!-- Col 4: DigiPlus R2M -->
+  <text class="lbl" x="624" y="29">DIGIPLUS R2M</text>
+  <text class="val-accent" x="624" y="61">1ST</text>
+  <text class="sub" x="624" y="80">TECH-PIC DEMO DAY</text>
+
+  <!-- Col 5: CAC Entity -->
+  <text class="lbl" x="824" y="29">INCORPORATED</text>
+  <text class="val" x="824" y="61">RC-9755589</text>
+  <text class="sub" x="824" y="80">ZIKFASH TECHNOLOGY LTD</text>
+
+  <!-- Col 6: Fellowship -->
+  <text class="lbl" x="1024" y="29">FELLOWSHIP</text>
+  <text class="val" x="1024" y="61">2025</text>
+  <text class="sub" x="1024" y="80">MILLENNIUM FELLOW · FUTA</text>
+</svg>

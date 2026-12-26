@@ -12,6 +12,15 @@
   <a href="https://ojaprices.intitech.dev"><img src="https://img.shields.io/badge/ELONI-live-09090b?style=flat-square&labelColor=18181b" alt="Eloni" /></a>
   <a href="https://www.linkedin.com/in/intitechdev/"><img src="https://img.shields.io/badge/LINKEDIN-intitechdev-09090b?style=flat-square&labelColor=18181b" alt="LinkedIn" /></a>
   <a href="https://x.com/intitechdev"><img src="https://img.shields.io/badge/X-@intitechdev-09090b?style=flat-square&labelColor=18181b" alt="X" /></a>
+  <img src="https://komarev.com/ghpvc/?username=intisor&style=flat-square&color=22c55e&labelColor=18181b&label=VIEWS" alt="Profile Views" />
+</p>
+
+<p>
+  <img src="./assets/proof-strip.svg" alt="Verified output and recognition: 2,698 contributions, 60 public repos, 1st Place FUTA MTC 6.0, 1st Place DigiPlus R2M, RC-9755589 ZikFash Technology Limited, Millennium Fellow 2025" width="100%" />
+</p>
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=intisor&theme=dark&background=09090b&border=27272a&stroke=27272a&ring=22c55e&fire=22c55e&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&border_radius=0&hide_border=false" alt="GitHub Contribution Streak" width="54%" />
 </p>
 
 </div>
@@ -86,6 +95,17 @@ Instead of forcing traders into rigid SKU forms, **Eloni** tracks channel-separa
 | [`qr-label-sheet`](https://github.com/intisor/qr-label-sheet) | Print-exact mm-true SVG & byte-level A4 PDF QR labels | `npm i github:intisor/qr-label-sheet` |
 | [`polyhaven-fetch`](https://github.com/intisor/polyhaven-fetch) | Pull CC0 glTF & PBR textures into `public/assets` in one command | `npx github:intisor/polyhaven-fetch` |
 | [`woo-price-index`](https://github.com/intisor/woo-price-index) | Price benchmarks from public WooCommerce stores with FX fallback | `npx github:intisor/woo-price-index` |
+
+---
+
+### Latest Engineering Writing
+
+| Topic | Read | Mirror |
+| :--- | :--- | :--- |
+| **Passive Geo-Ledger Across 7 Apps** (West Africa, zero Google Maps lock-in) | [DEV.to](https://dev.to/intitech/why-static-maps-break-in-west-africa-and-how-we-built-a-passive-geo-ledger-across-7-apps-4ama) | [Substack](https://intitech.substack.com/p/why-static-maps-break-in-west-africa) |
+| **VIIDII: Acoustic Beacons & CGNAT-Aware Integrity Scoring** | [DEV.to](https://dev.to/intitech/proxy-proof-campus-attendance-on-budget-android-phones-acoustic-beacons-and-cgnat-aware-integrity-1lnj) | [Substack](https://intitech.substack.com/p/proxy-proof-campus-attendance-on) |
+| **Owomida: Parsing Bank PDFs in Browser with Integer Kobo Math** | [DEV.to](https://dev.to/intitech/parsing-nigerian-bank-statement-pdfs-in-the-browser-with-integer-kobo-math-zero-server-uploads-lnl) | [Substack](https://intitech.substack.com/p/parsing-nigerian-bank-statement-pdfs) |
+| **Scrooge: Zero-Token Secrets & Adversarial QA on Fly.io Sprites** | [DEV.to](https://dev.to/intitech/zero-token-secrets-and-adversarial-qa-building-scrooge-on-flyio-sprites-for-hack-mas-3k3c) | [Substack](https://intitech.substack.com/p/zero-token-secrets-and-adversarial) |
 
 ---
 
