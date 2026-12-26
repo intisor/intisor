@@ -131,8 +131,8 @@ Instead of forcing traders into rigid SKU forms, **Eloni** tracks channel-separa
   <img src="https://img.shields.io/badge/Fly.io-18181b?style=flat-square" alt="Fly.io" />
 </p>
 
-## Availability
-
+## Availability: 
+  - anywhere that can be accessed via the internet 
 <div align="center">
   <sub>
     Built in Akure, Nigeria (WAT · UTC+1) &nbsp;·&nbsp;
